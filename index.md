@@ -15,16 +15,24 @@ myself in the direction of system programming.
 ### Quick Info
 
 **Real name:** Kirill
+
 **Nickname:** krllx9
+
 **Pronouns:** he/him
+
 **Role:** Software Engineer
+
 **Time zone:** Moscow, Russia (GMT+3)
 
 **Current Focus:** Learning Rust & Zig, 
 diving deep into low-level computing / computer architecture
+
 **Languages:** Go, Rust, Zig, C
+
 **Spoken languages:** Russian, English
+
 **Current OS:** NixOS
+
 **Editor:** Zed & Helix
 
 ### Featured projects
